@@ -1,0 +1,39 @@
+{% extends 'front/base.html.twig' %}
+
+{% block title %}{{ filiere.nom }} - SchoolPrepar{% endblock %}
+
+{% block body %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <a href="{{ path('app_filiere_index') }}" class="btn btn-link text-primary mb-4">
+            <i class="fa fa-arrow-left me-2"></i>Retour aux filières
+        </a>
+
+        <div class="bg-white shadow p-5">
+            <div class="d-inline-block bg-primary text-white fs-6 py-1 px-4 mb-3">{{ filiere.duree }}</div>
+            <h1 class="display-6 mb-4">{{ filiere.nom }}</h1>
+            <hr class="mb-4">
+            <p class="fs-5">{{ filiere.description }}</p>
+
+            <div class="row g-2 mt-4 pb-2">
+                <div class="col-sm-6">
+                    <i class="fa fa-check text-primary me-2"></i>Formation diplômante
+                </div>
+                <div class="col-sm-6">
+                    <i class="fa fa-check text-primary me-2"></i>Encadrement qualifié
+                </div>
+                <div class="col-sm-6">
+                    <i class="fa fa-check text-primary me-2"></i>Stages pratiques
+                </div>
+                <div class="col-sm-6">
+                    <i class="fa fa-check text-primary me-2"></i>Insertion professionnelle
+                </div>
+            </div>
+
+            <a href="{{ path('app_etablissement_index') }}" class="btn btn-primary py-3 px-5 mt-4">
+                Voir les établissements
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock %}

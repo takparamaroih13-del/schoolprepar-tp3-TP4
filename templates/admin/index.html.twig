@@ -1,0 +1,58 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Administration - SchoolPrepar{% endblock %}
+
+{% block body %}
+<div style="margin-bottom: 24px;">
+    <h2 style="font-size: 22px; font-weight: 600;">
+        <i class="fas fa-cog" style="color: #e53935;"></i> Back-office Administration
+    </h2>
+    <p>Gérez tous les éléments de la plateforme SchoolPrepar</p>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+    <div style="background: #16213e; border-radius: 14px; padding: 24px; text-align: center;">
+        <div style="width: 56px; height: 56px; background: rgba(100,181,246,0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+            <i class="fas fa-school" style="color: #64b5f6; font-size: 24px;"></i>
+        </div>
+        <h4 style="font-size: 15px; margin-bottom: 8px;">Établissements</h4>
+        <p style="font-size: 12px; opacity: 0.6; margin-bottom: 16px;">Gérer les établissements scolaires</p>
+        <a href="#" style="background: #e53935; color: white; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-size: 12px;">
+            <i class="fas fa-arrow-right"></i> Gérer
+        </a>
+    </div>
+
+    <div style="background: #16213e; border-radius: 14px; padding: 24px; text-align: center;">
+        <div style="width: 56px; height: 56px; background: rgba(105,213,138,0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+            <i class="fas fa-graduation-cap" style="color: #69d58a; font-size: 24px;"></i>
+        </div>
+        <h4 style="font-size: 15px; margin-bottom: 8px;">Filières</h4>
+        <p style="font-size: 12px; opacity: 0.6; margin-bottom: 16px;">Gérer les filières et programmes</p>
+        <a href="#" style="background: #e53935; color: white; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-size: 12px;">
+            <i class="fas fa-arrow-right"></i> Gérer
+        </a>
+    </div>
+
+    <div style="background: #16213e; border-radius: 14px; padding: 24px; text-align: center;">
+        <div style="width: 56px; height: 56px; background: rgba(255,213,79,0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+            <i class="fas fa-users" style="color: #ffd54f; font-size: 24px;"></i>
+        </div>
+        <h4 style="font-size: 15px; margin-bottom: 8px;">Utilisateurs</h4>
+        <p style="font-size: 12px; opacity: 0.6; margin-bottom: 16px;">Gérer les acteurs du système</p>
+        <a href="#" style="background: #e53935; color: white; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-size: 12px;">
+            <i class="fas fa-arrow-right"></i> Gérer
+        </a>
+    </div>
+
+    <div style="background: #16213e; border-radius: 14px; padding: 24px; text-align: center;">
+        <div style="width: 56px; height: 56px; background: rgba(239,154,154,0.15); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px;">
+            <i class="fas fa-calendar-alt" style="color: #ef9a9a; font-size: 24px;"></i>
+        </div>
+        <h4 style="font-size: 15px; margin-bottom: 8px;">Événements</h4>
+        <p style="font-size: 12px; opacity: 0.6; margin-bottom: 16px;">Planifier les événements scolaires</p>
+        <a href="#" style="background: #e53935; color: white; padding: 8px 16px; border-radius: 8px; text-decoration: none; font-size: 12px;">
+            <i class="fas fa-arrow-right"></i> Gérer
+        </a>
+    </div>
+</div>
+{% endblock %}

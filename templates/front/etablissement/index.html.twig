@@ -1,0 +1,28 @@
+{% extends 'front/base.html.twig' %}
+
+{% block title %}Établissements - SchoolPrepar{% endblock %}
+
+{% block body %}
+<div class="text-center mx-auto mb-5" style="max-width: 500px;">
+    <h6 class="text-primary text-uppercase mb-2">Nos partenaires</h6>
+    <h1 class="display-6 mb-4">Établissements partenaires</h1>
+</div>
+
+<div class="row g-4 justify-content-center">
+    {% for etab in etablissements %}
+    <div class="col-lg-4 col-md-6">
+        <div class="bg-white shadow d-flex align-items-center h-100 p-4" style="min-height: 150px;">
+            <div class="d-flex">
+                <div class="flex-shrink-0 btn-lg-square bg-primary">
+                    <i class="fa fa-school text-white"></i>
+                </div>
+                <div class="ps-4">
+                    <h5>{{ etab.nom }}</h5>
+                    <span><i class="fa fa-map-marker-alt text-primary me-2"></i>{{ etab.ville }}, {{ etab.pays }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
