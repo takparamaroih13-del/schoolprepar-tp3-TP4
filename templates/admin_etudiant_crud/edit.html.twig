@@ -1,0 +1,24 @@
+{% extends 'admin/base.html.twig' %}
+
+{% block title %}Modifier Étudiant{% endblock %}
+
+{% block body %}
+    <h1 class="mt-4">Modifier l'étudiant</h1>
+    <ol class="breadcrumb mb-4">
+        <li class="breadcrumb-item"><a href="{{ path('app_admin') }}">Dashboard</a></li>
+        <li class="breadcrumb-item"><a href="{{ path('app_admin_etudiant_crud_index') }}">Étudiants</a></li>
+        <li class="breadcrumb-item active">Modifier</li>
+    </ol>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            {{ include('admin_etudiant_crud/_form.html.twig', {'button_label': 'Mettre à jour'}) }}
+            <div class="mt-3 d-flex gap-2">
+                <a href="{{ path('app_admin_etudiant_crud_index') }}" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Retour à la liste
+                </a>
+                {{ include('admin_etudiant_crud/_delete_form.html.twig') }}
+            </div>
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,37 @@
+{{ form_start(form) }}
+    <div class="mb-3">
+        {{ form_label(form.nom, 'Nom', {'label_attr': {'class': 'form-label fw-bold'}}) }}
+        {{ form_widget(form.nom, {'attr': {'class': 'form-control'}}) }}
+        <div class="text-danger small">{{ form_errors(form.nom) }}</div>
+    </div>
+
+    <div class="mb-3">
+        {{ form_label(form.prenom, 'Prénom', {'label_attr': {'class': 'form-label fw-bold'}}) }}
+        {{ form_widget(form.prenom, {'attr': {'class': 'form-control'}}) }}
+        <div class="text-danger small">{{ form_errors(form.prenom) }}</div>
+    </div>
+
+    <div class="mb-3">
+        {{ form_label(form.email, 'Email', {'label_attr': {'class': 'form-label fw-bold'}}) }}
+        {{ form_widget(form.email, {'attr': {'class': 'form-control'}}) }}
+        <div class="text-danger small">{{ form_errors(form.email) }}</div>
+    </div>
+
+    <div class="mb-3">
+        {{ form_label(form.filiere, 'Filière', {'label_attr': {'class': 'form-label fw-bold'}}) }}
+        {{ form_widget(form.filiere, {'attr': {'class': 'form-select'}}) }}
+        <div class="text-danger small">{{ form_errors(form.filiere) }}</div>
+    </div>
+
+    {% if form.evenements is defined %}
+    <div class="mb-3">
+        {{ form_label(form.evenements, 'Événements', {'label_attr': {'class': 'form-label fw-bold'}}) }}
+        {{ form_widget(form.evenements, {'attr': {'class': 'form-select'}}) }}
+        <div class="text-danger small">{{ form_errors(form.evenements) }}</div>
+    </div>
+    {% endif %}
+
+    <button class="btn btn-primary">
+        <i class="fas fa-save"></i> {{ button_label|default('Enregistrer') }}
+    </button>
+{{ form_end(form) }}

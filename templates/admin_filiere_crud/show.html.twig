@@ -1,0 +1,37 @@
+{% extends 'admin/base.html.twig' %}
+
+{% block title %}Détail Filière{% endblock %}
+
+{% block body %}
+    <h1 class="mt-4">Détail de la filière</h1>
+    <ol class="breadcrumb mb-4">
+        <li class="breadcrumb-item"><a href="{{ path('app_admin') }}">Dashboard</a></li>
+        <li class="breadcrumb-item"><a href="{{ path('app_admin_filiere_crud_index') }}">Filières</a></li>
+        <li class="breadcrumb-item active">{{ filiere.nom }}</li>
+    </ol>
+
+    <div class="card mb-4">
+        <div class="card-header">
+            <i class="fas fa-graduation-cap me-1"></i> {{ filiere.nom }}
+        </div>
+        <div class="card-body">
+            <table class="table table-bordered">
+                <tbody>
+                    <tr>
+                        <th style="width: 200px;">Id</th>
+                        <td>{{ filiere.id }}</td>
+                    </tr>
+                    <tr>
+                        <th>Nom</th>
+                        <td>{{ filiere.nom }}</td>
+                    </tr>
+                    <tr>
+                        <th>Description</th>
+                        <td>{{ filiere.description }}</td>
+                    </tr>
+                    <tr>
+                        <th>Durée</th>
+                        <td><span class="badge bg-primary">{{ filiere.duree }}</span></td>
+                    </tr>
+                    <tr>
+                        <th>Établissement</th>
